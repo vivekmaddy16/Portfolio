@@ -7,52 +7,74 @@
   <title>Vivek Maddheshiya — Full Stack Developer</title>
   <meta name="description"
     content="Portfolio of Vivek Maddheshiya — Full Stack Developer specializing in React, Node.js, and scalable web applications.">
+  <meta name="theme-color" content="#e8eedd">
+
+  <!-- OpenGraph / Social Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Vivek Maddheshiya — Full Stack Developer">
+  <meta property="og:description" content="Portfolio of Vivek Maddheshiya — Full Stack Developer specializing in React, Node.js, and scalable web applications.">
+  <meta property="og:image" content="assets/profile.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Vivek Maddheshiya — Full Stack Developer">
+  <meta name="twitter:description" content="Portfolio of Vivek Maddheshiya — Full Stack Developer specializing in React, Node.js, and scalable web applications.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='25' fill='%232a3d18'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-size='48' font-weight='700' fill='%23f4f7ec'%3EVM%3C/text%3E%3C/svg%3E">
+
+  <!-- Preconnect & Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 </head>
 
 <body>
-  <div class="custom-cursor" id="cursor"></div>
+  <div class="custom-cursor" id="cursor" aria-hidden="true"></div>
 
   <!-- Nav -->
   <nav class="navbar" id="navbar">
-    <a href="#" class="nav-logo">Vivek Maddheshiya</a>
+    <a href="#home" class="nav-logo" aria-label="Vivek Maddheshiya Homepage">Vivek Maddheshiya</a>
     <div class="nav-center">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
         <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" />
       </svg>
-      B.Tech CSE · BBD University
+      <span>B.Tech CSE · BBD University</span>
     </div>
     <div class="nav-hamburger" id="menuToggle" role="button" tabindex="0" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
       <span></span>
     </div>
     <div class="nav-menu" id="navMenu">
-      <a href="#home">Home</a><a href="#aboutme">About</a><a href="#education">Education</a><a
-        href="#projects">Projects</a><a href="#contact">Contact</a>
+      <a href="#home">Home</a>
+      <a href="#aboutme">About</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#certs">Certifications</a>
+      <a href="#contact">Contact</a>
     </div>
   </nav>
 
   <!-- Hero -->
   <section class="hero" id="home">
-    <canvas id="hero-canvas"></canvas>
+    <canvas id="hero-canvas" aria-hidden="true"></canvas>
     <div class="hero-title reveal">
-      <h1>Hi I'm Vivek<br><em>Full Stack Developer</em></h1>
+      <h1>Hi, I'm Vivek<br><em>Full Stack Developer</em></h1>
     </div>
     <div class="hero-photo-center reveal">
-      <img src="assets/profile.png" alt="Vivek Maddheshiya">
+      <img src="assets/profile.png" alt="Vivek Maddheshiya" width="340" height="420">
       <div class="hero-badge"><span class="dot"></span> Available for new opportunities</div>
-      <div class="hero-desc">passionate about building scalable web applications and creating digital experiences that
-        connect users with value.</div>
-      <div class="hero-cta-wrap"><a href="assets/Vivek_Maddheshiya_Resume.pdf" target="_blank" class="hero-cta">Resume</a></div>
+      <div class="hero-desc">Passionate about building scalable web applications and creating digital experiences that connect users with value.</div>
+      <div class="hero-cta-wrap"><a href="assets/Vivek_Maddheshiya_Resume.pdf" target="_blank" rel="noopener noreferrer" class="hero-cta">Resume <span>📄</span></a></div>
       <div class="hero-avatars">
-        <img src="assets/profile.png" alt="Vivek Maddheshiya Avatar">
-        <div class="hero-avatars-info"><strong>Trusted by</strong>BBD University, Projects</div>
+        <div class="hero-avatar-icon">🎓</div>
+        <div class="hero-avatars-info"><strong>Academic Background</strong>BBD University · B.Tech CSE</div>
       </div>
     </div>
   </section>
 
-  <!-- Trusted -->
-  <div class="trusted reveal">
+  <!-- Tech Stack -->
+  <section class="trusted reveal" aria-label="Technologies used">
     <span class="trusted-label">Tech Stack</span>
     <div class="trusted-logos">
       <span><span class="tdot"></span> React</span>
@@ -60,9 +82,10 @@
       <span><span class="tdot"></span> MongoDB</span>
       <span><span class="tdot"></span> Python</span>
       <span><span class="tdot"></span> JavaScript</span>
+      <span><span class="tdot"></span> TypeScript</span>
       <span><span class="tdot"></span> Git</span>
     </div>
-  </div>
+  </section>
 
   <!-- About Me -->
   <section class="aboutme" id="aboutme">
@@ -70,24 +93,19 @@
       <div class="aboutme-left reveal">
         <span class="aboutme-lbl">/ About Me /</span>
         <h2 class="aboutme-title">A Passionate<br>Developer</h2>
-        <p class="aboutme-desc">I'm a Final-year B.Tech Computer Science student at BBD University, Lucknow with a CGPA
-          of 8.04. I have strong foundations in data structures, algorithms, and object-oriented programming with
-          hands-on experience in building scalable web applications.</p>
-        <p class="aboutme-desc" style="margin-top:-16px;">Passionate about learning new technologies and contributing to
-          reliable, high-quality software in collaborative team environments.</p>
+        <p class="aboutme-desc">I'm a Final-year B.Tech Computer Science student at BBD University, Lucknow with a CGPA of 8.04. I have strong foundations in data structures, algorithms, and object-oriented programming with hands-on experience in building scalable web applications.</p>
+        <p class="aboutme-desc aboutme-subdesc">Passionate about learning new technologies and contributing to reliable, high-quality software in collaborative team environments.</p>
         <div class="aboutme-stats">
-          <div class="aboutme-stat reveal"><span class="aboutme-stat-num">6+</span><span
-              class="aboutme-stat-lbl">Projects Built</span></div>
-          <div class="aboutme-stat reveal"><span class="aboutme-stat-num">4</span><span
-              class="aboutme-stat-lbl">Certifications</span></div>
-          <div class="aboutme-stat reveal"><span class="aboutme-stat-num">8.04</span><span
-              class="aboutme-stat-lbl">CGPA</span></div>
+          <div class="aboutme-stat reveal"><span class="aboutme-stat-num">6+</span><span class="aboutme-stat-lbl">Projects Built</span></div>
+          <div class="aboutme-stat reveal"><span class="aboutme-stat-num">4</span><span class="aboutme-stat-lbl">Certifications</span></div>
+          <div class="aboutme-stat reveal"><span class="aboutme-stat-num">8.04</span><span class="aboutme-stat-lbl">CGPA</span></div>
         </div>
       </div>
       <div class="aboutme-right reveal">
         <div class="aboutme-skills">
           <h3>Technical Skills</h3>
-          <div class="aboutme-skill-group"><span class="aboutme-skill-label">Languages</span>
+          <div class="aboutme-skill-group">
+            <span class="aboutme-skill-label">Languages</span>
             <div class="aboutme-skill-tags">
               <span class="aboutme-skill">C</span>
               <span class="aboutme-skill">C++</span>
@@ -96,26 +114,33 @@
               <span class="aboutme-skill">Python</span>
             </div>
           </div>
-          <div class="aboutme-skill-group"><span class="aboutme-skill-label">Technologies</span>
+          <div class="aboutme-skill-group">
+            <span class="aboutme-skill-label">Technologies & Frameworks</span>
             <div class="aboutme-skill-tags">
               <span class="aboutme-skill">React.js</span>
               <span class="aboutme-skill">Next.js</span>
               <span class="aboutme-skill">Node.js</span>
               <span class="aboutme-skill">Express.js</span>
-              
+              <span class="aboutme-skill">Tailwind CSS</span>
+              <span class="aboutme-skill">Socket.IO</span>
+              <span class="aboutme-skill">WebRTC</span>
             </div>
           </div>
-          <div class="aboutme-skill-group"><span class="aboutme-skill-label">Databases</span>
+          <div class="aboutme-skill-group">
+            <span class="aboutme-skill-label">Databases & ORM</span>
             <div class="aboutme-skill-tags">
               <span class="aboutme-skill">MongoDB</span>
               <span class="aboutme-skill">MySQL</span>
+              <span class="aboutme-skill">Prisma</span>
             </div>
           </div>
-          <div class="aboutme-skill-group"><span class="aboutme-skill-label">Tools & Practices</span>
+          <div class="aboutme-skill-group">
+            <span class="aboutme-skill-label">Tools & Practices</span>
             <div class="aboutme-skill-tags">
               <span class="aboutme-skill">Git</span>
               <span class="aboutme-skill">GitHub</span>
-
+              <span class="aboutme-skill">REST APIs</span>
+              <span class="aboutme-skill">Postman</span>
             </div>
           </div>
         </div>
@@ -130,10 +155,10 @@
       <h2 class="edu-title reveal">My Education Journey</h2>
     </div>
     <div class="edu-timeline">
-      <div class="edu-line"></div>
+      <div class="edu-line" aria-hidden="true"></div>
       <div class="edu-item reveal" data-year="2023 — Present">
         <div class="edu-card">
-          <div class="edu-icon">🎓</div>
+          <div class="edu-icon" aria-hidden="true">🎓</div>
           <h3>B.Tech in Computer Science</h3>
           <p class="edu-school">BBD University, Lucknow</p>
           <p class="edu-detail">CGPA: 8.04</p>
@@ -142,7 +167,7 @@
       </div>
       <div class="edu-item reveal" data-year="2022">
         <div class="edu-card">
-          <div class="edu-icon">📚</div>
+          <div class="edu-icon" aria-hidden="true">📚</div>
           <h3>Intermediate (Class XII)</h3>
           <p class="edu-school">Board of High School & Intermediate, UP</p>
           <p class="edu-detail">Percentage: 73.4%</p>
@@ -151,7 +176,7 @@
       </div>
       <div class="edu-item reveal" data-year="2020">
         <div class="edu-card">
-          <div class="edu-icon">🏫</div>
+          <div class="edu-icon" aria-hidden="true">🏫</div>
           <h3>High School (Class X)</h3>
           <p class="edu-school">Board of High School & Intermediate, UP</p>
           <p class="edu-detail">Percentage: 69%</p>
@@ -170,64 +195,65 @@
     <div class="proj-grid">
       <!-- Lobiie -->
       <div class="proj-card reveal">
-        <div class="proj-img"><img src="assets/lobiie.png" alt="Lobiie"></div>
+        <div class="proj-img">
+          <img src="assets/lobiie.png" alt="Lobiie Real-Time Chat & Video Platform Preview" width="550" height="320" loading="lazy">
+        </div>
         <div class="proj-info">
           <span class="proj-type">Real-Time Chat & Video Platform</span>
           <h3>Lobiie — Real-Time Chat & Video Platform</h3>
           <p>Built a real-time communication platform supporting text, voice, and video interactions using WebSockets (Socket.IO) and WebRTC. Features secure Clerk authentication, a Prisma/MySQL database schema, and server/channel management with shadcn/ui.</p>
           <div class="proj-tech"><span>Next.js</span><span>Socket.IO</span><span>WebRTC</span><span>MySQL</span><span>Prisma</span><span>Tailwind CSS</span></div>
           <div class="proj-links">
-            <a href="https://github.com/vivekmaddy16" target="_blank" class="proj-link-btn">GitHub →</a>
-            <button class="proj-live-btn" onclick="openProjectPopup('lobiie')">🔗 Live Preview</button>
+            <a href="https://github.com/vivekmaddy16" target="_blank" rel="noopener noreferrer" class="proj-link-btn">GitHub →</a>
+            <button class="proj-live-btn" onclick="openProjectPopup('lobiie')" aria-label="Preview Lobiie project details">🔍 View Details</button>
           </div>
         </div>
       </div>
       <!-- Fixify -->
       <div class="proj-card reverse reveal">
-        <div class="proj-img"><img src="assets/fixify.png" alt="Fixify"></div>
+        <div class="proj-img">
+          <img src="assets/fixify.png" alt="Fixify Hyperlocal Service Marketplace Preview" width="550" height="320" loading="lazy">
+        </div>
         <div class="proj-info">
           <span class="proj-type">Full Stack Application</span>
           <h3>Fixify — Hyperlocal Service Marketplace</h3>
-          <p>Engineered a scalable hyperlocal service marketplace enabling real-time connection between users and nearby
-            service providers. Features location-based filtering, SOS emergency capabilities, and modular backend
-            architecture.</p>
+          <p>Engineered a scalable hyperlocal service marketplace enabling real-time connection between users and nearby service providers. Features location-based filtering, SOS emergency capabilities, and modular backend architecture.</p>
           <div class="proj-tech"><span>React</span><span>Node.js</span><span>MongoDB</span><span>REST APIs</span></div>
           <div class="proj-links">
-            <a href="https://github.com/vivekmaddy16" target="_blank" class="proj-link-btn">GitHub →</a>
-            <button class="proj-live-btn" onclick="openProjectPopup('fixify')">🔗 Live Preview</button>
+            <a href="https://github.com/vivekmaddy16" target="_blank" rel="noopener noreferrer" class="proj-link-btn">GitHub →</a>
+            <button class="proj-live-btn" onclick="openProjectPopup('fixify')" aria-label="Preview Fixify project details">🔍 View Details</button>
           </div>
         </div>
       </div>
       <!-- HireBoost -->
       <div class="proj-card reveal">
-        <div class="proj-img"><img src="assets/hireboost.png" alt="HireBoost"></div>
+        <div class="proj-img">
+          <img src="assets/hireboost.png" alt="HireBoost Smart Resume Optimizer Preview" width="550" height="320" loading="lazy">
+        </div>
         <div class="proj-info">
           <span class="proj-type">AI-Powered Tool</span>
           <h3>HireBoost — Smart Resume Optimizer</h3>
-          <p>Built an AI-powered resume optimizer using NLP to align resumes with job descriptions. Features keyword
-            extraction, ATS scoring, and automated bullet point generation using Gemini API for impactful resume
-            content.</p>
+          <p>Built an AI-powered resume optimizer using NLP to align resumes with job descriptions. Features keyword extraction, ATS scoring, and automated bullet point generation using Gemini API for impactful resume content.</p>
           <div class="proj-tech"><span>React</span><span>Node.js</span><span>Gemini API</span><span>NLP</span></div>
           <div class="proj-links">
-            <a href="https://github.com/vivekmaddy16" target="_blank" class="proj-link-btn">GitHub →</a>
-            <button class="proj-live-btn" onclick="openProjectPopup('hireboost')">🔗 Live Preview</button>
+            <a href="https://github.com/vivekmaddy16" target="_blank" rel="noopener noreferrer" class="proj-link-btn">GitHub →</a>
+            <button class="proj-live-btn" onclick="openProjectPopup('hireboost')" aria-label="Preview HireBoost project details">🔍 View Details</button>
           </div>
         </div>
       </div>
       <!-- Briefly -->
       <div class="proj-card reverse reveal">
-        <div class="proj-img"><img src="assets/briefly.png" alt="Briefly"></div>
+        <div class="proj-img">
+          <img src="assets/briefly.png" alt="Briefly AI News Aggregator Preview" width="550" height="320" loading="lazy">
+        </div>
         <div class="proj-info">
           <span class="proj-type">AI News Aggregator</span>
           <h3>Briefly — AI-Powered News Aggregator</h3>
-          <p>Developed an AI-powered news aggregator delivering real-time headlines with intelligent summaries via
-            Gemini AI. Features multi-source content aggregation with fallback mechanisms ensuring 99% uptime, and a
-            real-time search pipeline reducing content consumption time by 60%.</p>
-          <div class="proj-tech"><span>Next.js</span><span>Gemini AI</span><span>Tailwind CSS</span><span>NewsAPI</span>
-          </div>
+          <p>Developed an AI-powered news aggregator delivering real-time headlines with intelligent summaries via Gemini AI. Features multi-source content aggregation with fallback mechanisms ensuring high uptime and fast content delivery.</p>
+          <div class="proj-tech"><span>Next.js</span><span>Gemini AI</span><span>Tailwind CSS</span><span>NewsAPI</span></div>
           <div class="proj-links">
-            <a href="https://github.com/vivekmaddy16/Briefly" target="_blank" class="proj-link-btn">GitHub →</a>
-            <button class="proj-live-btn" onclick="openProjectPopup('briefly')">🔗 Live Preview</button>
+            <a href="https://github.com/vivekmaddy16/Briefly" target="_blank" rel="noopener noreferrer" class="proj-link-btn">GitHub →</a>
+            <button class="proj-live-btn" onclick="openProjectPopup('briefly')" aria-label="Preview Briefly project details">🔍 View Details</button>
           </div>
         </div>
       </div>
@@ -239,12 +265,12 @@
     <div class="proj-popup-overlay" onclick="closeProjectPopup()"></div>
     <div class="proj-popup-content">
       <button class="proj-popup-close" onclick="closeProjectPopup()" aria-label="Close modal">✕</button>
-      <h3 id="popupTitle"></h3>
+      <h3 id="popupTitle">Project Details</h3>
       <div class="proj-popup-frame">
         <img id="popupImage" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E" alt="Project Preview">
       </div>
       <div class="proj-popup-actions">
-        <a id="popupGithub" href="" target="_blank" class="proj-link-btn">View on GitHub →</a>
+        <a id="popupGithub" href="https://github.com/vivekmaddy16" target="_blank" rel="noopener noreferrer" class="proj-link-btn">View on GitHub →</a>
       </div>
     </div>
   </div>
@@ -254,30 +280,30 @@
     <span class="ps-lbl reveal">/ My Process /</span>
     <h2 class="ps-title reveal">Here's how it works</h2>
     <div class="p-cards">
-      <div class="p-arrows">
-        <svg class="arrow-1" viewBox="0 0 80 60" fill="none">
+      <div class="p-arrows" aria-hidden="true">
+        <svg class="arrow-1" viewBox="0 0 80 60" fill="none" focusable="false">
           <path d="M5 50 C25 10, 55 10, 75 35" stroke="#8fad5a" stroke-width="2.5" fill="none" stroke-linecap="round" />
           <polygon points="72,30 78,38 70,36" fill="#8fad5a" />
         </svg>
-        <svg class="arrow-2" viewBox="0 0 80 60" fill="none">
+        <svg class="arrow-2" viewBox="0 0 80 60" fill="none" focusable="false">
           <path d="M5 15 C25 55, 55 55, 75 25" stroke="#8fad5a" stroke-width="2.5" fill="none" stroke-linecap="round" />
           <polygon points="72,29 78,22 70,22" fill="#8fad5a" />
         </svg>
       </div>
       <div class="p-card reveal rd1">
-        <div class="p-icon">🔍</div>
+        <div class="p-icon" aria-hidden="true">🔍</div>
         <div class="p-num">01</div>
         <h3>Discover</h3>
         <p>Understanding the problem domain, researching user needs, and designing scalable solutions.</p>
       </div>
       <div class="p-card reveal rd2">
-        <div class="p-icon">🎨</div>
+        <div class="p-icon" aria-hidden="true">🎨</div>
         <div class="p-num">02</div>
         <h3>Design</h3>
         <p>Crafting intuitive user interfaces, building modular architectures, and responsive components.</p>
       </div>
       <div class="p-card reveal rd3">
-        <div class="p-icon">✅</div>
+        <div class="p-icon" aria-hidden="true">✅</div>
         <div class="p-num">03</div>
         <h3>Deliver</h3>
         <p>Building, testing, and deploying production-ready applications with optimized performance.</p>
@@ -286,39 +312,39 @@
   </section>
 
   <!-- Certifications -->
-  <section class="certs">
+  <section class="certs" id="certs">
     <h2 class="certs-title reveal">Certifications</h2>
     <div class="cert-grid">
       <div class="cert-card reveal rd1">
-        <div class="cert-q">"</div>
+        <div class="cert-q" aria-hidden="true">"</div>
         <p class="cert-txt">Completed Full Stack Web Development covering end-to-end MERN stack (React, Node.js, Express.js, and MongoDB) with production-grade practices.</p>
         <div class="cert-author">
-          <div class="cert-icon">💻</div>
-          <div class="cert-author-txt"><strong>PrepInsta</strong><span>Full Stack Developer (2026)</span></div>
+          <div class="cert-icon" aria-hidden="true">💻</div>
+          <div class="cert-author-txt"><strong>PrepInsta</strong><span>Full Stack Developer</span></div>
         </div>
       </div>
       <div class="cert-card reveal rd2">
-        <div class="cert-q">"</div>
+        <div class="cert-q" aria-hidden="true">"</div>
         <p class="cert-txt">Mastered CRUD operations, aggregation pipelines, indexing, and distributed database operations with Node.js.</p>
         <div class="cert-author">
-          <div class="cert-icon">🍃</div>
+          <div class="cert-icon" aria-hidden="true">🍃</div>
           <div class="cert-author-txt"><strong>GeeksforGeeks</strong><span>MongoDB Developer's Toolkit</span></div>
         </div>
       </div>
       <div class="cert-card reveal rd1">
-        <div class="cert-q">"</div>
+        <div class="cert-q" aria-hidden="true">"</div>
         <p class="cert-txt">Gained cloud infrastructure design, deployment pipelines, and AWS core services skills for scalable web applications.</p>
         <div class="cert-author">
-          <div class="cert-icon">☁️</div>
-          <div class="cert-author-txt"><strong>PrepInsta</strong><span>AWS Cloud (2026)</span></div>
+          <div class="cert-icon" aria-hidden="true">☁️</div>
+          <div class="cert-author-txt"><strong>PrepInsta</strong><span>AWS Cloud Foundations</span></div>
         </div>
       </div>
       <div class="cert-card reveal rd2">
-        <div class="cert-q">"</div>
+        <div class="cert-q" aria-hidden="true">"</div>
         <p class="cert-txt">Completed Software Engineering simulation practicing agile workflows, code reviews, and professional SDLC practices.</p>
         <div class="cert-author">
-          <div class="cert-icon">💼</div>
-          <div class="cert-author-txt"><strong>Forage</strong><span>J.P. Morgan Simulation (2024)</span></div>
+          <div class="cert-icon" aria-hidden="true">💼</div>
+          <div class="cert-author-txt"><strong>Forage</strong><span>J.P. Morgan Simulation</span></div>
         </div>
       </div>
     </div>
@@ -326,25 +352,24 @@
 
   <!-- Get in Touch -->
   <section class="contact" id="contact">
-    <div class="waves">
-      <svg viewBox="0 0 1440 320" preserveAspectRatio="none" style="opacity:.2">
+    <div class="waves" aria-hidden="true">
+      <svg viewBox="0 0 1440 320" preserveAspectRatio="none" style="opacity:.2" focusable="false">
         <path fill="rgba(107,140,62,.5)"
           d="M0,160L48,176C96,192,192,224,288,218.7C384,213,480,171,576,165.3C672,160,768,192,864,197.3C960,203,1056,181,1152,165.3C1248,149,1344,139,1392,133.3L1440,128L1440,320L0,320Z" />
       </svg>
-      <svg viewBox="0 0 1440 320" preserveAspectRatio="none" style="opacity:.15">
+      <svg viewBox="0 0 1440 320" preserveAspectRatio="none" style="opacity:.15" focusable="false">
         <path fill="rgba(74,107,42,.4)"
           d="M0,224L48,208C96,192,192,160,288,154.7C384,149,480,171,576,186.7C672,203,768,213,864,202.7C960,192,1056,160,1152,149.3C1248,139,1344,149,1392,154.7L1440,160L1440,320L0,320Z" />
       </svg>
     </div>
     <div class="contact-content reveal">
       <h2>Let's Make<br>It Happen</h2>
-      <p>Always open to new opportunities, collaborations, and creative challenges. Let's work together to bring your
-        ideas to life.</p>
+      <p>Always open to new opportunities, collaborations, and creative challenges. Let's work together to bring your ideas to life.</p>
       <div class="contact-links-row">
         <a href="mailto:vivekmaddheshiya19@gmail.com" class="contact-chip">📧 vivekmaddheshiya19@gmail.com</a>
         <a href="tel:+917237900686" class="contact-chip">📱 +91-7237900686</a>
-        <a href="https://github.com/vivekmaddy16" target="_blank" class="contact-chip">💻 GitHub</a>
-        <a href="https://linkedin.com/in/vivekm007" target="_blank" class="contact-chip">🔗 LinkedIn</a>
+        <a href="https://github.com/vivekmaddy16" target="_blank" rel="noopener noreferrer" class="contact-chip">💻 GitHub</a>
+        <a href="https://www.linkedin.com/in/vivekmaddy16" target="_blank" rel="noopener noreferrer" class="contact-chip">🔗 LinkedIn</a>
       </div>
       <a href="mailto:vivekmaddheshiya19@gmail.com" class="contact-btn">Get in Touch →</a>
     </div>
@@ -352,9 +377,16 @@
 
   <!-- Footer -->
   <footer class="footer">
-    <span>© 2026 Vivek Maddheshiya. All rights reserved.</span>
-    <div><a href="#home">Home</a><a href="#aboutme">About</a><a href="#projects">Projects</a><a
-        href="https://github.com/vivekmaddy16" target="_blank">GitHub</a><a href="#contact">Contact</a></div>
+    <span>© <span id="currentYear">2026</span> Vivek Maddheshiya. All rights reserved.</span>
+    <div class="footer-links">
+      <a href="#home">Home</a>
+      <a href="#aboutme">About</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#certs">Certifications</a>
+      <a href="https://github.com/vivekmaddy16" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="#contact">Contact</a>
+    </div>
   </footer>
 
   <script src="script.js"></script>
